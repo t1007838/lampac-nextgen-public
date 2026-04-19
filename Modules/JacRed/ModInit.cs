@@ -64,6 +64,9 @@ namespace JacRed
                             conf.Jackett.Anilibria.showdown = await showdown("anilibria", conf.Jackett.Anilibria);
                             conf.Jackett.Animelayer.showdown = await showdown("animelayer", conf.Jackett.Animelayer);
                             conf.Jackett.Anifilm.showdown = await showdown("anifilm", conf.Jackett.Anifilm);
+                            conf.Jackett.X1337.showdown = await showdown("1337x", conf.Jackett.X1337);
+                            conf.Jackett.Eztv.showdown = await showdown("eztv", conf.Jackett.Eztv);
+                            conf.Jackett.ThePirateBay.showdown = await showdown("thepiratebay", conf.Jackett.ThePirateBay);
                         }
                     }
                     catch (System.Exception ex)

@@ -36,5 +36,13 @@
         public TrackerSettings Animelayer = new TrackerSettings("http://animelayer.ru");
 
         public TrackerSettings Anifilm = new TrackerSettings("https://anifilm.pro");
+
+
+        // English public trackers
+        public TrackerSettings X1337 = new TrackerSettings("https://1337x.to");
+
+        public TrackerSettings Eztv = new TrackerSettings("https://eztv.re");
+
+        public TrackerSettings ThePirateBay = new TrackerSettings("https://thepiratebay.org");
     }
 }

@@ -78,7 +78,9 @@ namespace JacRed.Engine
                     RutrackerController.search(host, torrents, search, new string[] { "movie", "multfilm", "documovie" }),
                     BitruController.search(host, torrents, search, new string[] { "movie" }),
                     SelezenController.search(host, torrents, search),
-                    BigFanGroup.search(host, torrents, search, new string[] { "movie", "multfilm", "documovie" })
+                    BigFanGroup.search(host, torrents, search, new string[] { "movie", "multfilm", "documovie" }),
+                    X1337Controller.search(host, torrents, search, new string[] { "movie" }),
+                    ThePirateBayController.search(host, torrents, search, new string[] { "movie" })
                 };
 
                 await Task.WhenAll(tasks);
@@ -113,7 +115,10 @@ namespace JacRed.Engine
                     RutrackerController.search(host, torrents, search, new string[] { "serial", "multserial", "docuserial" }),
                     BitruController.search(host, torrents, search, new string[] { "serial" }),
                     LostfilmController.search(host, torrents, search),
-                    BigFanGroup.search(host, torrents, search, new string[] { "serial", "multserial", "docuserial", "tvshow" })
+                    BigFanGroup.search(host, torrents, search, new string[] { "serial", "multserial", "docuserial", "tvshow" }),
+                    X1337Controller.search(host, torrents, search, new string[] { "serial" }),
+                    EztvController.search(host, torrents, search, new string[] { "serial" }),
+                    ThePirateBayController.search(host, torrents, search, new string[] { "serial" })
                 };
 
                 await Task.WhenAll(tasks);
@@ -132,7 +137,9 @@ namespace JacRed.Engine
                     NNMClubController.search(host, torrents, search, new string[] { "docuserial", "documovie" }),
                     TolokaController.search(host, torrents, search, new string[] { "docuserial", "documovie" }),
                     RutrackerController.search(host, torrents, search, new string[] { "tvshow" }),
-                    BigFanGroup.search(host, torrents, search, new string[] { "tvshow" })
+                    BigFanGroup.search(host, torrents, search, new string[] { "tvshow" }),
+                    X1337Controller.search(host, torrents, search, new string[] { "tvshow" }),
+                    ThePirateBayController.search(host, torrents, search, new string[] { "tvshow" })
                 };
 
                 await Task.WhenAll(tasks);
@@ -148,7 +155,9 @@ namespace JacRed.Engine
                     NNMClubController.search(host, torrents, search, new string[] { "docuserial", "documovie" }),
                     TolokaController.search(host, torrents, search, new string[] { "docuserial", "documovie" }),
                     RutrackerController.search(host, torrents, search, new string[] { "docuserial", "documovie" }),
-                    BigFanGroup.search(host, torrents, search, new string[] { "docuserial", "documovie" })
+                    BigFanGroup.search(host, torrents, search, new string[] { "docuserial", "documovie" }),
+                    X1337Controller.search(host, torrents, search, new string[] { "documovie" }),
+                    ThePirateBayController.search(host, torrents, search, new string[] { "documovie" })
                 };
 
                 await Task.WhenAll(tasks);
@@ -193,7 +202,10 @@ namespace JacRed.Engine
                     AnifilmController.search(host, torrents, search),
                     SelezenController.search(host, torrents, search),
                     LostfilmController.search(host, torrents, search),
-                    BigFanGroup.search(host, torrents, search, null)
+                    BigFanGroup.search(host, torrents, search, null),
+                    X1337Controller.search(host, torrents, search, null),
+                    EztvController.search(host, torrents, search, null),
+                    ThePirateBayController.search(host, torrents, search, null)
                 };
 
                 await Task.WhenAll(tasks);
